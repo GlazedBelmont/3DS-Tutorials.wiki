@@ -11,14 +11,16 @@ _For more info, please visit https://3ds.eiphax.tech/piracy.html._
 **Note that this is for 3DS-only**
 
 This tutorial is valid for: 
-- NES
-- Gameboy
-- Gameboy Color
-- Gameboy Advance
-- GameGear
-- Etc.
+-Gameboy,
+-Gameboy Color,
+-Gameboy Advance,
+-GameGear
+Etc.
 
-SNES VC are strangely made so the ROM is altered and cannot be extracted.
+NES VC uses the TNES header which makes them not playable if dumped and trying to removing the header is quite a pain.
+
+SNES VC are strangely made so the ROM is altered and cannot be extracted. If you were to extract it correctly, the sound would be destroyed.
+
 
 
  **What you'll need:**
