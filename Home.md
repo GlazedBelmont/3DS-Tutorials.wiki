@@ -15,7 +15,6 @@ This tutorial is valid for:
 - Gameboy Color,
 - Gameboy Advance,
 - GameGear
-- Etc.
 
 NES VC uses the TNES header which makes them not playable if dumped and trying to removing the header is quite a pain.
 
