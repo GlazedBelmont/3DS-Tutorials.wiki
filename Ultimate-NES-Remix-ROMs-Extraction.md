@@ -38,7 +38,7 @@ Firstly, here's the list of the games we will be extracting:
 
 1) First, open Godmode9 by booting the console while holding the Start button (or the button you've assigned it to)
 
-2) Navigate to `[C:] GAMERCART`, and press A
+2) Navigate to `[C:] GAMECART`, and press A
 
 3) Hover the `.trim.3ds` and press A
 
