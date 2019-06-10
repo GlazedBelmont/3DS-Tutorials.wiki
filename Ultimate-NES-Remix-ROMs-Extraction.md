@@ -52,7 +52,7 @@ Firstly, here's the list of the games we will be extracting:
 
 8) Press A on the `emu` directory
 
-9) Hover the `rom` directory and press A on it
+9) Hover the `rom` directory and press R+A on it
 
 10) Press A on `Copy to 0:/gm9/out`
 
