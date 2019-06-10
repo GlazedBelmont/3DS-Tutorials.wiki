@@ -75,4 +75,11 @@ This includes:
 Those are the filenames of the files inside the `rom` folder we just dumped.
 
 ***
+ 
+**Section II : Fixing the header**
+
+Oh boy, that's the tricky part.
+For the sake of simplicity, I'll be using GM9's hex editor for my examples.
+
+So, here's the list of the INES headers that I've discovered:
 
