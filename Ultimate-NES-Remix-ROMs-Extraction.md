@@ -81,5 +81,23 @@ Those are the filenames of the files inside the `rom` folder we just dumped.
 Oh boy, that's the tricky part.
 For the sake of simplicity, I'll be using GM9's hex editor for my examples.
 
-So, here's the list of the INES headers that I've discovered:
+So, the first 4 bytes will **ALWAYS** be `4E 45 53 1A` and the 8th byte is always `00` , if byte 9-16 aren't all `00`, you're most likely trying to edit a FDS rom which __will not work__ if you fix the header this way.
 
+So, here's the list of the INES headers that I've discovered:
+INES headers for the roms in Ultimate NES Remix
+
+- BALLOON/ Balloon fight: `4E 45 53 1A 01 01 00 00`
+- BIKE/Excitebike: `4E 45 53 1A 01 01 01 00`
+- DK1/Donkey Kong: `4E 45 53 1A 01 01 00 00`
+- DK2/ Donkey Kong Jr.: `4E 45 53 1A 01 01 01 00`
+- DOCTOR/Dr. Mario: `4E 45 53 1A 02 04 10 00`
+- UsIKARUS/ Kid Icarus: `4E 45 53 1A 08 00 11 00`
+- KIRBY/UsKirby/ Kirby's adventure: `4E 45 53 1A 20 20 42 00`
+- MB/ Mario Bros: `4E 45 53 1A 01 01 00 00`
+- PUNCH/Mike Tyson's Punch-out!!: `4E 45 53 1A 00 10 90 00`
+- SMB1/ Super Mario Bros: `4E 45 53 1A 02 01 01 00`
+- SMB3/UsSMB3: `4E 45 53 1A 10 10 40 00`
+- UsSMBUSA/SMBUSA/ Super Mario Bros 2 (US): `4E 45 53 1A 00 10 40 00`
+- UsMETROID: `4E 45 53 1A 08 00 10 00`
+- ZELDA/UsZELDA/The Legend of Zelda: `4E 45 53 1A 08 00 12 00`
+- UsZELDA2/The Adventure of Link: `4E 45 53 1A 08 19 12 00`
