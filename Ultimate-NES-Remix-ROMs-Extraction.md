@@ -22,7 +22,7 @@ Firstly, here's the list of the games we will be extracting:
 - Metroid
 - Punch-Out!!
 - Super Mario Bros.
---Super Mario Bros.: The Lost Levels--
+- ~~Super Mario Bros.: The Lost Levels~~
 - Super Mario Bros. 2
 - Super Mario Bros. 3
 - The Legend of Zelda
