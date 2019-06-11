@@ -136,7 +136,7 @@ The words that are `like this` are the filenames of the roms, the name after it 
 
 So, if you have a basic knowledge of hex editing, you'll pretty much know what to do, change the highlighted bytes from the TNES screenshot to the ones corresponding to your game.
 
-For those of you who do not have a hex editing experience, I'll make a short tutorial:
+For those of you who do not have experience in hex editing, I'll make a short tutorial:
 
 1) **FIRST OF ALL, MAKE A COPY OF THE FILE BEFORE EDITING IT** Press Y on the rom, go somewhere else in your sd card and then press Y again and press A on `copy path`
 
