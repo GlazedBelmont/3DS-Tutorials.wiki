@@ -132,3 +132,24 @@ The words that are `like this` are the filenames of the roms, the name after it 
 - `UsMETROID`/ Metroid: `4E 45 53 1A 08 00 10 00`
 - `ZELDA`/`UsZELDA`/The Legend of Zelda: `4E 45 53 1A 08 00 12 00`
 - `UsZELDA2`/The Adventure of Link: `4E 45 53 1A 08 19 12 00`
+
+
+So, if you have a basic knowledge of hex editing, you'll pretty much know what to do, change the highlighted bytes from the TNES screenshot to the ones corresponding to your game.
+
+For those of you who do not have a hex editing experience, I'll make a short tutorial:
+
+1) **FIRST OF ALL, MAKE A COPY OF THE FILE BEFORE EDITING IT** Press Y on the rom, go somewhere else in your sd card and then press Y again and press A on `copy path`
+
+2) Press A on your rom and press A on `Show in Hexeditor` that's gonna take you to the hex editing screen.
+
+_Basic controls in the Hexeditor_
+
+Pressing A once will make a byte go red, that's the byte you're editing, you can freely move around with the D-pad.
+
+Holding A while having a byte in red is going to edit it. Any input on the D-pad will either change the 1st part of the byte or the 2nd part.
+
+`⬅️ and ➡️`  will edit the first number so if I were to press `➡️` while holding A on the byte `00`, the byte would become `10`
+
+`⬆️ and ⬇️` will edit the second number so if I were to press `⬆️` while holding A on the byte `00` , the byte would become `01`
+
+Also, the order of the numbers are different, it goes like this `0 1 2 3 4 5 6 7 8 9 A B C D E F`
