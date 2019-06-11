@@ -1,7 +1,7 @@
 
 # How to extract ROMs from _Ultimate NES Remix_
 
-`by: Glazed_Belmont
+`by: Glazed_Belmont`
 
 
 ![](https://i.imgur.com/k8LbKCj.jpg)
