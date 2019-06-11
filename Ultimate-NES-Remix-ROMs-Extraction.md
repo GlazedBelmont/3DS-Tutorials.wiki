@@ -40,37 +40,57 @@ Firstly, here's the list of the games we will be extracting:
 
 2) Navigate to `[C:] GAMECART`, and press A
 
+![](https://i.imgur.com/QDyh0UL.png)
+
 3) Hover the `.trim.3ds` and press A
+
+![](https://i.imgur.com/ouTYPfz.png)
 
 4) Press A on `NCSD image options...` and then press A on `Mount image to drive`
 
+![](https://i.imgur.com/GK1oLdV.png)
+
 5) Press A when asked to enter the path
+
+![](https://i.imgur.com/8jVjn86.png)
 
 6) Now, we are inside the gamecart's rom, you will see multiple things including a directory called `content0.game`, press A on that one
 
+![](https://i.imgur.com/2A1TZRO.png)
+
 7) Press A on the `romfs` directory
+
+![](https://i.imgur.com/2sw2YDr.png)
 
 8) Press A on the `emu` directory
 
+![](https://i.imgur.com/rwYnIkv.png)
+
 9) Hover the `rom` directory and press R+A on it
+
+![](https://i.imgur.com/gNpNQdv.png)
 
 10) Press A on `Copy to 0:/gm9/out`
 
+![](https://i.imgur.com/hod0qFB.png)
+
+Your `rom` folder will now be in `SD:/gm9/out`
+
 **Section II : Editing the roms**
 
-So, let me give you a bit of context before continuing with the guide, the roms we just extracted aren't playable in an emulator currently. Why, you may ask? Because they aren't using the correct header. They have a TNES header, and we need them to be using an INES header.
+So, let me give you a bit of context before continuing with the guide, the roms we just extracted aren't playable in an emulator currently. Why, you may ask? Because they aren't using the correct header. They have a TNES header, and we need them to be using a INES header.
 
 Normally, this would require quite a lot of research but don't worry, I have converted all the possible roms for you and prepared a list of the bytes you would have to edit.
 
 ## DISCLAIMER
 
-**Some roms will not work even if you give them an INES header because they are FDS (Famicom Disk System) roms.**
+**Some roms will not work even if you give them a INES header because they are FDS (Famicom Disk System) roms.**
 
 This includes:
-- ICARUS
-- METROID
-- SMB2 (Lost Levels)
-- ZELDA2 (Adventure of Link)
+- `ICARUS`
+- `METROID`
+- `SMB2` (Lost Levels)
+- `ZELDA2` (Adventure of Link)
 
 Those are the filenames of the files inside the `rom` folder we just dumped.
 
@@ -83,21 +103,33 @@ For the sake of simplicity, I'll be using GM9's hex editor for my examples.
 
 So, the first 4 bytes will **ALWAYS** be `4E 45 53 1A` and the 8th byte is always `00` , if byte 9-16 aren't all `00`, you're most likely trying to edit a FDS rom which __will not work__ if you fix the header this way.
 
+That`s a TNES header
+
+![](https://i.imgur.com/8hcQCXb.png)
+
+and that's a INES header
+
+![](https://i.imgur.com/dvoVMIH.png)
+
+The difference is quite visible, they are totally different
+
 So, here's the list of the INES headers that I've discovered:
 INES headers for the roms in Ultimate NES Remix
 
-- BALLOON/ Balloon fight: `4E 45 53 1A 01 01 00 00`
-- BIKE/Excitebike: `4E 45 53 1A 01 01 01 00`
-- DK1/Donkey Kong: `4E 45 53 1A 01 01 00 00`
-- DK2/ Donkey Kong Jr.: `4E 45 53 1A 01 01 01 00`
-- DOCTOR/Dr. Mario: `4E 45 53 1A 02 04 10 00`
-- UsIKARUS/ Kid Icarus: `4E 45 53 1A 08 00 11 00`
-- KIRBY/UsKirby/ Kirby's adventure: `4E 45 53 1A 20 20 42 00`
-- MB/ Mario Bros: `4E 45 53 1A 01 01 00 00`
-- PUNCH/Mike Tyson's Punch-out!!: `4E 45 53 1A 00 10 90 00`
-- SMB1/ Super Mario Bros: `4E 45 53 1A 02 01 01 00`
-- SMB3/UsSMB3: `4E 45 53 1A 10 10 40 00`
-- UsSMBUSA/SMBUSA/ Super Mario Bros 2 (US): `4E 45 53 1A 00 10 40 00`
-- UsMETROID: `4E 45 53 1A 08 00 10 00`
-- ZELDA/UsZELDA/The Legend of Zelda: `4E 45 53 1A 08 00 12 00`
-- UsZELDA2/The Adventure of Link: `4E 45 53 1A 08 19 12 00`
+The words that are `like this` are the filenames of the roms, the name after it is the game it corresponds to. If your filename isn`t on this list, then it is a FDS rom
+
+- `BALLOON`/ Balloon fight: `4E 45 53 1A 01 01 00 00`
+- `BIKE`/Excitebike: `4E 45 53 1A 01 01 01 00`
+- `DK1`/Donkey Kong: `4E 45 53 1A 01 01 00 00`
+- `DK2`/ Donkey Kong Jr.: `4E 45 53 1A 01 01 01 00`
+- `DOCTOR`/Dr. Mario: `4E 45 53 1A 02 04 10 00`
+- `UsIKARUS`/ Kid Icarus: `4E 45 53 1A 08 00 11 00`
+- `KIRBY`/`UsKirby`/ Kirby's Adventure: `4E 45 53 1A 20 20 42 00`
+- `MB`/ Mario Bros: `4E 45 53 1A 01 01 00 00`
+- `PUNCH`/Mike Tyson's Punch-out!!: `4E 45 53 1A 00 10 90 00`
+- `SMB1`/ Super Mario Bros: `4E 45 53 1A 02 01 01 00`
+- `SMB3`/`UsSMB3`/ Super Mario Bros 3: `4E 45 53 1A 10 10 40 00`
+- `UsSMBUSA`/`SMBUSA`/ Super Mario Bros 2 (US): `4E 45 53 1A 00 10 40 00`
+- `UsMETROID`/ Metroid: `4E 45 53 1A 08 00 10 00`
+- `ZELDA`/`UsZELDA`/The Legend of Zelda: `4E 45 53 1A 08 00 12 00`
+- `UsZELDA2`/The Adventure of Link: `4E 45 53 1A 08 19 12 00`
