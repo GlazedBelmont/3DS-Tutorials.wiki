@@ -114,7 +114,6 @@ and that's a INES header
 The difference is quite visible, they are totally different
 
 So, here's the list of the INES headers that I've discovered:
-INES headers for the roms in Ultimate NES Remix
 
 The words that are `like this` are the filenames of the roms, the name after it is the game it corresponds to. If your filename isn`t on this list, then it is a FDS rom
 
