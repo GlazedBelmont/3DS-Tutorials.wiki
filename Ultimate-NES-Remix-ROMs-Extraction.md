@@ -152,4 +152,5 @@ Holding A while having a byte in red is going to edit it. Any input on the D-pad
 
 `⬆️ and ⬇️` will edit the second number so if I were to press `⬆️` while holding A on the byte `00` , the byte would become `01`
 
-Also, the order of the numbers are different, it goes like this `0 1 2 3 4 5 6 7 8 9 A B C D E F`
+Also, the order of the numbers are different, it goes like this 
+`0 1 2 3 4 5 6 7 8 9 A B C D E F`
