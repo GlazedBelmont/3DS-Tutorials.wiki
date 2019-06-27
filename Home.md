@@ -1,6 +1,8 @@
-# How to extract a ROM file out of a 3DS Virtual Console
 
-Sometimes, some games are so rare that a physical copy is very expensive, though if the game is available on the Virtual Console, it is a lot cheaper. Buying a Virtual Console is like buying the cart, you can dump the ROM and use it on emulators and rom hacks. 
+# How to extract a ROM file out of a 3DS Virtual Console 
+>by GlazedBelmont
+
+Some games are so rare that a physical copy is very expensive, though if the game is available on the Virtual Console, it is a lot cheaper. Buying a Virtual Console is like buying the cart, you can dump the ROM and use it on emulators and rom hacks. 
 
 Note that the same rules apply on digital games and physical games:
 - You own ONE license so installing the game in multiple consoles is illegal.
@@ -16,9 +18,9 @@ This tutorial is valid for:
 - Gameboy Advance,
 - GameGear
 
-NES VC uses the TNES header which makes them not playable if dumped and trying to removing the header is quite a pain.
+NES VC uses the TNES header which makes them not playable if dumped and trying to fix the header is quite a pain.
 
-SNES VC are strangely made so the ROM is altered and cannot be extracted. If you were to extract it correctly, the sound would be destroyed.
+SNES VC are strangely made so the ROM is altered and cannot be extracted without being vanilla. If you were to extract it correctly, the sound would be destroyed.
 
 
 
@@ -53,17 +55,19 @@ SNES VC are strangely made so the ROM is altered and cannot be extracted. If you
 
 6. Find the Virtual Console game that you want to extract the ROM from and press A on it.
 
-![](https://i.imgur.com/OXdBvIu.jpg)
+![](https://i.imgur.com/vA2UTXo.png)
 
 7. Press A on 《TMD file options...》.
  
-![](https://i.imgur.com/qpTqk7F.jpg)
+![](https://i.imgur.com/m2vcAAu.png) 
 
 8. Press A on 《Mount CXI/NDS to drive》.
 
-![](https://i.imgur.com/gHL8ZFE.jpg)
+![](https://i.imgur.com/yvYXUFo.png) 
 
 9. Confirm with A.
+
+![](https://i.imgur.com/ZSTWP2T.png)
 
 10. Now, you will be into the files of the Virtual Console game.
 
@@ -169,16 +173,28 @@ SNES VC are strangely made so the ROM is altered and cannot be extracted. If you
 
 ![](https://i.imgur.com/kNlfjt0.png)
 
-10. Done! Magic!
+10. Done!
 
 ![](https://i.imgur.com/OVJcbfG.png)
+
+### Section III: Dumping a GBA bios
+
+**Nintendo has included GBA bios in many VC titles, you can use this bios with gbarunner2 or an emulator to recreate that nostalgic boot screen.**
+
+1. In the 《romfs》 folder, if there is a file called 《agb.bin》, guess what, that's your GBA bios.
+
+![](https://i.imgur.com/zRvVML9.png)
+
+2. Press A on 《copy to gm9/out》 and you now have a legally obtained GBA bios.
+
+![](https://i.imgur.com/ZEJhWgg.png)
 
 ***
 
 ### Acknowledgements
-I'd like to thank Chromaryu#6870, Spunky#0030, radostin04#1337, Hikaru#1042 and eip∞#3283.
+I'd like to thank Chromaryu#6870, Spunky#0030, radostin04#1337, Hikaru#1042, eip∞#3283 and validusername16#9643.
 
-Thanks to arm9#6666 for the wiki.
+Thanks to arm9#6666 for the markdown conversion.
 
  This tutorial wouldn't be the same without your help. 
 
