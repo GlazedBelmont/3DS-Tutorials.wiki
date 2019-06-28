@@ -41,7 +41,7 @@ __Note that you can skip Section I if you've already dumped your cart to an untr
 
 1. Find your rom in `SD:/gm9/out`
 
-![](https://i.imgur.com/WgXhPKa.png)
+![](https://i.imgur.com/FnrzBpS.png)
 
 > if you planned to use your sd card at the same time, you can move your rom onto your PC but for the sake of simplicity, I'll keep it there.
 
