@@ -34,3 +34,7 @@ __Note that you can skip Section I if you've already dumped your cart to an untr
 4. Press A on `Copy to gm9/out`
 
 ![](https://i.imgur.com/DwTEzmF.png)
+
+5. Your rom will now be in `SD:/gm9/out`
+
+### Section II: Patching
