@@ -7,7 +7,7 @@ Hi, in this tutorial, you will learn how to patch nds roms to make them playable
 **What you will need**
 * A hacked 3DS with Luma with [Godmode9](https://github.com/d0k3/GodMode9/releases/tag/v1.8.0) (`Godmode9.firm` in `luma/payloads`)  
 *  DS or DSi enhanced game cartridges. Click [here](https://i.imgur.com/6xiiUdMl.png) to help identify which type the cart is.
-* [DS-Scene ROM Tool](https://mega.nz/#!3cp0EKYA!nagGGknXfE_kLqtdipeVzD0AzBiNlIH_7qOj7FaRyo0)
+* [DS-Scene Rom Tool](https://mega.nz/#!3cp0EKYA!nagGGknXfE_kLqtdipeVzD0AzBiNlIH_7qOj7FaRyo0)
 * (Optional) [xDelta Patcher](https://sourceforge.net/projects/xdelta3-gui/files/latest/download) 
 ***
 
@@ -38,4 +38,25 @@ __Note that you can skip Section I if you've already dumped your cart to an untr
 5. Your rom will now be in `SD:/gm9/out`
 
 ### Section II: Patching
-  
+
+1. Find your rom in `SD:/gm9/out`
+
+![](https://i.imgur.com/WgXhPKa.png)
+
+> if you planned to use your sd card at the same time, you can move your rom onto your PC but for the sake of simplicity, I'll keep it there.
+
+2. Extract the contents of the 7z of DS-Scene (since the files aren't in a folder, I'd say you make a new folder for them so you dont mix the files with your other stuff.)
+
+![](https://i.imgur.com/Xi8HXzT.png)
+
+3. Go to the folder you've extracted the contents to and double click `DS-Scene Rom Tool.exe`
+
+![](https://i.imgur.com/w1opT2S.png)
+
+4. You will now be in DS-Scene. First thing that I'd recommend would be to go and check for updates for the AP Database.
+
+![](https://i.imgur.com/0xcnMdd.png?2)
+
+5. Click `File -> Open File...` and select the rom that you've dumped.
+
+![](https://i.imgur.com/j6zoVmL.png)
