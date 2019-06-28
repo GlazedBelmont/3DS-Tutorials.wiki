@@ -15,10 +15,23 @@ Hi, in this tutorial, you will learn how to patch nds roms to make them playable
 __Note that you can skip Section I if you've already dumped your cart to an untrimmed format__
 
 ### Section I: Dumping
+
 1. Boot your 3DS console while holding the Start button to boot into Godmode9
 > If Godmode9 1.8.0 hangs to a splash screen, has blank screen(s), or its just not booting at all, make a copy of the `Godmode9.firm` and rename this copy to whatever you'd like, so after that, you will have __two__ .firm files in `luma/payloads`
 
-![](https://i.imgur.com/feXDLre.png)
+![](https://i.imgur.com/feXDLre.png?1)
 
 
+2. Navigate over `[C:] GAMECART` and press A on it
 
+![](https://i.imgur.com/9OrCm6U.png?1) 
+
+ **You will most likely be seeing 2 files (`trim.nds` and `.nds`)**
+
+3. Hover your `.nds` __NOT your `.trim.nds`__, if you continue this guide with the trimmed rom, **you will not be able to ap patch your rom due to the software not recognizing it correctly**  and press A on it
+
+![](https://i.imgur.com/1MuuiOj.png?1)
+
+4. Press A on `Copy to gm9/out`
+
+![](https://i.imgur.com/DwTEzmF.png)
