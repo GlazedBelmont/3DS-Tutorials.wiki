@@ -59,4 +59,8 @@ __Note that you can skip Section I if you've already dumped your cart to an untr
 
 5. Click `File -> Open File...` and select the rom that you've dumped.
 
-![](https://i.imgur.com/j6zoVmL.png)
+![](https://i.imgur.com/JgOFCVa.png)
+
+***
+### Note that the other steps will vary depending if your game has an ap patch available in DS-Scene's database.
+***
