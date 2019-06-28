@@ -6,8 +6,7 @@ Hi, in this tutorial, you will learn how to patch nds roms to make them playable
 
 **What you will need**
 * A hacked 3DS with Luma with [Godmode9](https://github.com/d0k3/GodMode9/releases/tag/v1.8.0) (`Godmode9.firm` in `luma/payloads`)  
-* DS carts or DSi Enhanced carts
-(how to make the difference between carts pic)
+*  DS or DSi enhanced game cartridges. Click [here](https://i.imgur.com/6xiiUdMl.png) to help identify which type the cart is.
 * [DS-Scene ROM Tool](https://mega.nz/#!3cp0EKYA!nagGGknXfE_kLqtdipeVzD0AzBiNlIH_7qOj7FaRyo0)
 * (Optional) [xDelta Patcher](https://sourceforge.net/projects/xdelta3-gui/files/latest/download) 
 ***
