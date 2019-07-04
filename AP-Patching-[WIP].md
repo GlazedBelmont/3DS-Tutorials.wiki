@@ -112,3 +112,7 @@ If there isn't one, then either your rom does not need to be AP patched or no pa
 If you get any type of errors, please verify that you are using the right patch for your game and region.
 
 4. If the patching succeeds, your rom has been AP patched.
+***
+** Acknowledgements **
+
+
