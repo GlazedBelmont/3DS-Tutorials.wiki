@@ -15,19 +15,19 @@ __Note that you can skip Section I if you've already dumped your cart to an untr
 
 ### Section I: Dumping
 
-1. Boot your 3DS console while holding the Start button to boot into Godmode9
-> If Godmode9 1.8.0 hangs to a splash screen, has blank screen(s), or its just not booting at all, make a copy of the `Godmode9.firm` and rename this copy to whatever you'd like, so after that, you will have __two__ .firm files in `luma/payloads`
+1. Boot your 3DS console while holding the Start button to boot into Godmode9.
+> If Godmode9 1.8.0 hangs to a splash screen, has blank screen(s), or its just not booting at all, make a copy of the `Godmode9.firm` and rename this copy to whatever you'd like, so after that, you will have __two__ .firm files in `luma/payloads`.
 
 ![](https://i.imgur.com/feXDLre.png?1)
 
 
-2. Navigate over `[C:] GAMECART` and press A on it
+2. Navigate over `[C:] GAMECART` and press A on it.
 
 ![](https://i.imgur.com/9OrCm6U.png?1) 
 
  **You will most likely be seeing 2 files (`trim.nds` and `.nds`)**
 
-3. Hover your `.nds` __NOT your `.trim.nds`__, if you continue this guide with the trimmed rom, **you will not be able to ap patch your rom due to the software not recognizing it correctly**  and press A on it
+3. Hover your `.nds` __NOT your `.trim.nds`__, if you continue this guide with the trimmed rom, **you will not be able to ap patch your rom due to the software not recognizing it correctly**  and press A on it.
 
 ![](https://i.imgur.com/1MuuiOj.png?1)
 
@@ -64,3 +64,38 @@ __Note that you can skip Section I if you've already dumped your cart to an untr
 ***
 ### Note that the other steps will vary depending if your game has an ap patch available in DS-Scene's database.
 ***
+
+#### If it is supported by DS-Scene:
+> There would be a ![](https://i.imgur.com/PAZJLJ1t.png) on the `AP Patch` tab.
+
+1. Move to the `Export` tab.
+
+![](https://i.imgur.com/wehPJLQm.png)
+
+2. (Optional) Enable `Trim Garbage` and then  `Safe Trim` so the rom will be trimmed in size and be AP patched.
+
+![](https://i.imgur.com/zBZV8qG.png)
+
+3. **Make sure `Apply AP Patch` is enabled.**
+
+![](https://i.imgur.com/HuRB3DR.png)
+
+4. Don't change the `Repack Options` 
+>`No repack (.nds|.3ds)` by default)
+
+![](https://i.imgur.com/XrXm2gw.png)
+
+5. Click on `Export Rom`, select where you want to save your rom and click `Save`
+
+6. Your rom has been AP patched and optionally trimmed.
+
+***
+#### If it isn't supported by DS-Scene:
+> By clicking on the `AP Patch` tab, you would see this: 
+
+![](https://i.imgur.com/ondhNcgm.png)
+
+1. Download the [xDelta Patcher](https://sourceforge.net/projects/xdelta3-gui/files/latest/download).
+
+
+2.
