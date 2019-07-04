@@ -8,7 +8,7 @@ Hi, in this tutorial, you will learn how to patch nds roms to make them playable
 * A hacked 3DS with Luma with [Godmode9](https://github.com/d0k3/GodMode9/releases/tag/v1.8.0) (`Godmode9.firm` in `luma/payloads`)  
 *  DS or DSi enhanced game cartridges. Click [here](https://i.imgur.com/6xiiUdMl.png) to help identify which type the cart is.
 * [DS-Scene Rom Tool](https://mega.nz/#!3cp0EKYA!nagGGknXfE_kLqtdipeVzD0AzBiNlIH_7qOj7FaRyo0)
-* (Optional) [xDelta Patcher](https://sourceforge.net/projects/xdelta3-gui/files/latest/download) 
+* (Optional) [xDelta Patcher](https://www.romhacking.net/utilities/598/) 
 ***
 
 __Note that you can skip Section I if you've already dumped your cart to an untrimmed format__
@@ -95,7 +95,20 @@ __Note that you can skip Section I if you've already dumped your cart to an untr
 
 ![](https://i.imgur.com/ondhNcgm.png)
 
-1. Download the [xDelta Patcher](https://sourceforge.net/projects/xdelta3-gui/files/latest/download).
+1. Download the [xDelta Patcher](https://www.romhacking.net/utilities/598/).
 
 
-2.
+2. Check if there is a patch for your rom [there](https://www.odrive.com/s/8443cc3a-862e-41d7-b064-09378f79f6b3-5965a89a)
+
+If there is one, continue to step 3.
+
+If there isn't one, then either your rom does not need to be AP patched or no patches have been found for your gamr/region. For both of those options, you cannot continue this guide.
+
+
+3. Open the `xdeltaUI.exe` , select your .xdelta patch that you got from the odrive, select your rom and select where you want the patched rom to be saved.
+
+> **DO NOT OVERWRITE YOUR ORIGINAL ROM**
+
+If you get any type of errors, please verify that you are using the right patch for your game and region.
+
+4. If the patching succeeds, your rom has been AP patched.
