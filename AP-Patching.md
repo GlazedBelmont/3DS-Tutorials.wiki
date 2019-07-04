@@ -53,7 +53,7 @@ __Note that you can skip Section I if you've already dumped your cart to an untr
 
 ![](https://i.imgur.com/w1opT2S.png)
 
-4. You will now be in DS-Scene. First thing that I'd recommend would be to go and check for updates for the AP Database.
+4. You will now be in DS-Scene. **DO NOT UPDATE THE AP DATABASE** , that will download an outdated version and some games wont be supported anymore.
 
 ![](https://i.imgur.com/0xcnMdd.png?2)
 
