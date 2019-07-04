@@ -114,6 +114,7 @@ If you get any type of errors, please verify that you are using the right patch 
 4. If the patching succeeds, your rom has been AP patched.
 ***
 ** Acknowledgements **
+
 Thanks to RandalHoffman#0687 for giving me the task to do this guide.
 
 props to crc gang
