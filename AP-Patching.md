@@ -11,6 +11,9 @@ Hi, in this tutorial, you will learn how to patch nds roms to make them playable
 * (Optional) [xDelta Patcher](https://www.romhacking.net/utilities/598/) 
 ***
 
+**Click [here](https://docs.google.com/spreadsheets/d/1LRTkXOUXraTMjg1eedz_f7b5jiuyMv2x6e_jY_nyHSc/edit?usp=drivesdk) to see if your game requires AP patching or not**
+***
+
 __Note that you can skip Section I if you've already dumped your cart to an untrimmed format__
 
 ### Section I: Dumping
