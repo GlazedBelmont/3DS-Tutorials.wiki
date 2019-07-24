@@ -29,96 +29,96 @@ __Veuillez noter que si vous avez déja dumpé votre cartouche dans un format no
 
  **Vous allez voir 2 fichiers (`trim.nds` and `.nds`)**
 
-3. Allez sur le fichier `.nds` __NOT your `.trim.nds`__, if you continue this guide with the trimmed rom, **you will not be able to ap patch your rom due to the software not recognizing it correctly**  and press A on it.
+3. Allez sur le fichier `.nds` et __non le ficher `.trim.nds`__, si vous continuez ce guide avec une rom trimmée, **vous serez incapable de patcher votre rom correctement.**  et appuyez sur A.
 
 ![](https://i.imgur.com/1MuuiOj.png?1)
 
-4. Press A on `Copy to gm9/out`
+4. Appuyez sur A sur `Copy to gm9/out`
 
 ![](https://i.imgur.com/DwTEzmF.png)
 
-5. Your rom will now be in `SD:/gm9/out`
+5. Votre rom sera dans `SD:/gm9/out`
 
 ### Section II: Patching
 
-1. Find your rom in `SD:/gm9/out`
+1. Trouvez votre rom dans `SD:/gm9/out`
 
 ![](https://i.imgur.com/FnrzBpS.png)
 
-> if you planned to use your sd card at the same time, you can move your rom onto your PC but for the sake of simplicity, I'll keep it there.
+> Si vous planifiez utiliser votre carte SD en meme temps, vouz pouvez deplacer votre rom sur votre ordinateur mais je vais laisser la rom là où elle est.
 
-2. Extract the contents of the 7z of DS-Scene (since the files aren't in a folder, I'd say you make a new folder for them so you dont mix the files with your other stuff.)
+2. Décompressez le contenu du 7z de DS-Scene (étant donné que les fichiers ne sont pas dans un dossier, je vous conseille d'en faire un nouveau)
 
 ![](https://i.imgur.com/Xi8HXzT.png)
 
-3. Go to the folder you've extracted the contents to and double click `DS-Scene Rom Tool.exe`
+3. Allez dans le dossier où vous avez décompressé le contenu et cliquez deux fois sur `DS-Scene Rom Tool.exe`
 
 ![](https://i.imgur.com/w1opT2S.png)
 
-4. You will now be in DS-Scene. **DO NOT UPDATE THE AP DATABASE** , that will download an outdated version and some games wont be supported anymore.
+4. Vous serez désormais dans DS-Scene **NE METTEZ PAS LA AP DATABASE À JOUR** , cela téléchargera une version obsolète et beaucoup de jeux ne seront plus supportés.
 
 ![](https://i.imgur.com/0xcnMdd.png?2)
 
-5. Click `File -> Open File...` and select the rom that you've dumped.
+5. Cliquez `File -> Open File...` et sélectionnez la rom que vous avez dumpée.
 
 ![](https://i.imgur.com/JgOFCVa.png)
 
 ***
-### Note that the other steps will vary depending if your game has an ap patch available in DS-Scene's database.
+### Veuillez notez que les étapes suivantes varient dépendamment si votre jeu est supporté par DS-Scene.
 ***
 
-#### If it is supported by DS-Scene:
-> There would be a ![](https://i.imgur.com/PAZJLJ1t.png) on the `AP Patch` tab.
+#### Si il est supporté par DS-Scene:
+> Il y aura un ![](https://i.imgur.com/PAZJLJ1t.png) sur la fenêtre `AP Patch`.
 
-1. Move to the `Export` tab.
+1. Allez dans la fenêtre `Export`.
 
 ![](https://i.imgur.com/wehPJLQm.png)
 
-2. (Optional) Enable `Trim Garbage` and then  `Safe Trim` so the rom will be trimmed in size and be AP patched.
+2. (Facultatif mais très recommandé) Activez `Trim Garbage` et sélectionner `Safe Trim` pour que la rom soit trimmée en plus d'être patchée. 
 
 ![](https://i.imgur.com/zBZV8qG.png)
 
-3. **Make sure `Apply AP Patch` is enabled.**
+3. **Verifiez que `Apply AP Patch` est activé.**
 
 ![](https://i.imgur.com/HuRB3DR.png)
 
-4. Don't change the `Repack Options` 
->`No repack (.nds|.3ds)` by default)
+4. Ne touchez pas à `Repack Options` 
+>`No repack (.nds|.3ds)` par défaut)
 
 ![](https://i.imgur.com/XrXm2gw.png)
 
-5. Click on `Export Rom`, select where you want to save your rom and click `Save`
+5. Cliquez sur `Export Rom`, sélectionnez où vous voulez sauvegarder la rom et cliquez `Save`
 
-6. Your rom has been AP patched and optionally trimmed.
+6. Votre rom est maintenant AP patchée et obtionnelement trimmée.
 
 ***
-#### If it isn't supported by DS-Scene:
-> By clicking on the `AP Patch` tab, you would see this: 
+#### Si il n'est pas supporté par DS-Scene:
+> En cliquant sur la fenêtre `AP Patch`, you devriez voir ceci: 
 
 ![](https://i.imgur.com/ondhNcgm.png)
 
-1. Download the [xDelta Patcher](https://www.romhacking.net/utilities/598/).
+1. Téléchargez [xDelta Patcher](https://www.romhacking.net/utilities/598/).
 
 
-2. Check if there is a patch for your rom [there](https://www.odrive.com/s/8443cc3a-862e-41d7-b064-09378f79f6b3-5965a89a)
+2. Trouver un patch pour votre jeu [ici](https://www.odrive.com/s/8443cc3a-862e-41d7-b064-09378f79f6b3-5965a89a)
 
-If there is one, continue to step 3.
+Si vous en trouvez un, continuez vers l'étape 3.
 
-If there isn't one, then either your rom does not need to be AP patched or no patches have been found for your gamr/region. For both of those options, you cannot continue this guide.
+Si vous n'en trouvez pas un, soit votre rom n'a pas besoin d'être AP patchée ou aucun patchs n'existe pour votre jeu/région, Pour ces deux options, vous ne pouvez pas continuer ce guide.
 
 
-3. Open the `xdeltaUI.exe` , select your .xdelta patch that you got from the odrive, select your rom and select where you want the patched rom to be saved.
+3. Ouvrez le `xdeltaUI.exe` , sélectionnez votre patch .xdelta que vous avez eu avec le lien du haut, sélectionnez votre rom et sélectionnez où vous voulez sauvegarder la rom patchée.
 
-> **DO NOT OVERWRITE YOUR ORIGINAL ROM**
+> **NE SUPPRIMEZ PAS VOTRE ROM ORIGINALE**
 
-If you get any type of errors, please verify that you are using the right patch for your game and region.
+Si vous avez des erreurs, vérifiez quevous utilisez le bon patch pour votre jeu et région. 
 
-4. If the patching succeeds, your rom has been AP patched.
+4. Si le patching est fini, votre rom est maintenant AP patchée.
 ***
 
-### Acknowledgements
+### Remerciements 
 
-Thanks to [RandalHoffman#0687](https://github.com/MechanicalDragon0687) for giving me the task to do this guide.
+Merci à[RandalHoffman#0687](https://github.com/MechanicalDragon0687) pour m'avoir donné la tâche de faire ce guide.
 
 props to crc gang
 ***
