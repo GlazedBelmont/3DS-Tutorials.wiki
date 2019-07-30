@@ -118,7 +118,11 @@ SNES VC are strangely made so the ROM is altered and cannot be extracted without
 
 ![](https://i.imgur.com/vzCZZcq.png?1)
 
-4. Launch this script 
+4. Launch [this script](https://github.com/GlaZedBelmont/Ultimate-NES-Remix-Rom-Dumper/releases/download/TNES2INES/tnes2ines.gm9)
+
+5. Select your rom and select the mirroring.
+
+6. Your rom is now playable in an emulator.
 
 ### GameGear
 
