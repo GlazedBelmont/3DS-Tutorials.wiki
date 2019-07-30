@@ -39,15 +39,15 @@ SNES VC are strangely made so the ROM is altered and cannot be extracted without
 
 1. Boot while holding the Start button to access Godmode9. 
 
-![](https://i.imgur.com/feXDLre.png)
+![](https://i.imgur.com/feXDLre.png?1)
 
 2. Navigate to 《[A:] SYSNAND SD》 and press A.
 
-![](https://i.imgur.com/mekBeB2.png)
+![](https://i.imgur.com/mekBeB2.png?1)
 
 3. Hover on 《title》 and press R+A.
 
-![](https://i.imgur.com/kvrNZ74.png)
+![](https://i.imgur.com/kvrNZ74.png?1)
 
 4. Press A on 《Search for titles》 and wait until it finishes searching.
 
@@ -57,19 +57,19 @@ SNES VC are strangely made so the ROM is altered and cannot be extracted without
 
 6. Find the Virtual Console game that you want to extract the ROM from and press A on it.
 
-![](https://i.imgur.com/vA2UTXo.png)
+![](https://i.imgur.com/vA2UTXo.png?1)
 
 7. Press A on 《TMD file options...》.
  
-![](https://i.imgur.com/m2vcAAu.png) 
+![](https://i.imgur.com/m2vcAAu.png?1) 
 
 8. Press A on 《Mount CXI/NDS to drive》.
 
-![](https://i.imgur.com/yvYXUFo.png) 
+![](https://i.imgur.com/yvYXUFo.png?1) 
 
 9. Confirm with A.
 
-![](https://i.imgur.com/ZSTWP2T.png)
+![](https://i.imgur.com/ZSTWP2T.png?1)
 
 10. Now, you will be into the files of the Virtual Console game.
 
@@ -81,7 +81,7 @@ SNES VC are strangely made so the ROM is altered and cannot be extracted without
 
 1. You will see a folder called 《romfs》 , press A on it.
 
-![](https://i.imgur.com/z7kFzl6.png)
+![](https://i.imgur.com/z7kFzl6.png?1)
 
 2. Follow the instructions depending on the system:
 
@@ -89,15 +89,15 @@ SNES VC are strangely made so the ROM is altered and cannot be extracted without
 
  1. Open the folder called: 《rom》.
 
-![](https://i.imgur.com/eufTmQK.png)
+![](https://i.imgur.com/eufTmQK.png?1)
 
 2. Press A on the file shown.
 
-![](https://i.imgur.com/FxWxCm1.png)
+![](https://i.imgur.com/FxWxCm1.png?1)
 
 3. Press A on 《Copy to gm9/out》.
 
-![](https://i.imgur.com/gYtnIxQ.png)
+![](https://i.imgur.com/gYtnIxQ.png?1)
 
 4. Change the file extension to either 《.gb》 for original Gameboy games and 《.gbc》 for Gameboy Color games.
  
@@ -107,77 +107,77 @@ SNES VC are strangely made so the ROM is altered and cannot be extracted without
 
 1. Open the folder called 《rom》.
 
-![](https://i.imgur.com/WosubKW.png)
+![](https://i.imgur.com/WosubKW.png?1)
 
 2. Press A on the file shown. 
 
-![](https://i.imgur.com/kzfbYeE.png)
+![](https://i.imgur.com/kzfbYeE.png?1)
 
 3. Press A on 《Copy to gm9/out》.
 
-![](https://i.imgur.com/vzCZZcq.png)
+![](https://i.imgur.com/vzCZZcq.png?1)
 
-4. Rename the file extension to 《.nes》.
+4. Launch this script 
 
 **GameGear**
 
 1. Open the folder called 《system》.
 
-![](https://i.imgur.com/NUVx4CD.png)
+![](https://i.imgur.com/NUVx4CD.png?1)
 
 2. Open the folder called 《roms》.
 
-![](https://i.imgur.com/mGHt92x.png)
+![](https://i.imgur.com/mGHt92x.png?1)
 
 3. Press A on the file.
 
-![](https://i.imgur.com/ENVAvPO.png)
+![](https://i.imgur.com/ENVAvPO.png?1)
 
 4. Press A on 《copy to gm9/out》.
 
-![](https://i.imgur.com/n1jI4sD.png)
+![](https://i.imgur.com/n1jI4sD.png?1)
 
 ### Section II.I: Extracting a GBA VC title 
 
 1. Navigate to the folder named 《exefs》 and press A.
 
-![](https://i.imgur.com/61aLxV4.png)
+![](https://i.imgur.com/61aLxV4.png?1)
 
 2. Press A on the file named 《.code》.
 
-![](https://i.imgur.com/FkEIgTh.png)
+![](https://i.imgur.com/FkEIgTh.png?1)
 
 3. Press A on 《copy to gm9/out》.
 
-![](https://i.imgur.com/DaCts1B.png)
+![](https://i.imgur.com/DaCts1B.png?1)
 
 4. Press B until you return to main menu of gm9.
 
-![](https://i.imgur.com/feXDLre.png)
+![](https://i.imgur.com/feXDLre.png?1)
 
 5. Go in 《SD》 then in 《gm9》 and then in 《out》.
 
-![](https://i.imgur.com/0aBfyru.png)
+![](https://i.imgur.com/0aBfyru.png?1)
 
 6. Press A on the file 《.code》.
 
-![](https://i.imgur.com/RWKcn5p.png)
+![](https://i.imgur.com/RWKcn5p.png?1)
 
 7. Press A on 《GBA image options》.
 
-![](https://i.imgur.com/76fKTn2.png)
+![](https://i.imgur.com/76fKTn2.png?1)
 
 8. Press A on 《Rename file》.
 
-![](https://i.imgur.com/z5H012n.png)
+![](https://i.imgur.com/z5H012n.png?1)
 
 9. Confirm with A.
 
-![](https://i.imgur.com/kNlfjt0.png)
+![](https://i.imgur.com/kNlfjt0.png?1)
 
 10. Done!
 
-![](https://i.imgur.com/OVJcbfG.png)
+![](https://i.imgur.com/OVJcbfG.png?1)
 
 ### Section III: Dumping a GBA bios
 
@@ -185,11 +185,11 @@ SNES VC are strangely made so the ROM is altered and cannot be extracted without
 
 1. In the 《romfs》 folder, if there is a file called 《agb.bin》, guess what, that's your GBA bios.
 
-![](https://i.imgur.com/zRvVML9.png)
+![](https://i.imgur.com/zRvVML9.png?1)
 
 2. Press A on 《copy to gm9/out》 and you now have a legally obtained GBA bios.
 
-![](https://i.imgur.com/ZEJhWgg.png)
+![](https://i.imgur.com/ZEJhWgg.png?1)
 
 ***
 
