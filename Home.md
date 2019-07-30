@@ -10,8 +10,6 @@ Note that the same rules apply on digital games and physical games:
 
 _For more info, please visit https://3ds.eiphax.tech/piracy.html._
 
-If you wanted to dump a GBA bios, head to [here](https://github.com/GlaZedBelmont/3DS-Tutorials/wiki)
-
 **Note that this is for 3DS-only**
 
 This tutorial is valid for: 
