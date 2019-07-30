@@ -10,17 +10,18 @@ Note that the same rules apply on digital games and physical games:
 
 _For more info, please visit https://3ds.eiphax.tech/piracy.html._
 
-**If you wanted to dump a GBA bios, click [here](https://github.com/GlaZedBelmont/3DS-Tutorials/wiki/3DS-VC-and-GBA-bios-Extraction-Tutorial#section-iii-dumping-a-gba-bios)
+**If you wanted to dump a GBA bios, click [here](https://github.com/GlaZedBelmont/3DS-Tutorials/wiki/3DS-VC-and-GBA-bios-Extraction-Tutorial#section-iii-dumping-a-gba-bios)**
 
 **Note that this is for 3DS-only**
 
 This tutorial is valid for: 
 - Gameboy,
 - Gameboy Color,
+- NES,
 - Gameboy Advance,
 - GameGear
 
-NES VC uses the TNES header which makes them not playable if dumped and trying to fix the header is quite a pain.
+NES VC uses the TNES header which makes them not playable if dumped and trying to fix the header is quite a pain. Luckily, we have a GodMode9 script thanks to [Validusername16](https://github.com/Validusername16) that fix the header for you.
 
 SNES VC are strangely made so the ROM is altered and cannot be extracted without being vanilla. If you were to extract it correctly, the sound would be destroyed.
 
@@ -85,7 +86,7 @@ SNES VC are strangely made so the ROM is altered and cannot be extracted without
 
 2. Follow the instructions depending on the system:
 
-**Gameboy and Gameboy Color**
+### Gameboy and Gameboy Color
 
  1. Open the folder called: 《rom》.
 
@@ -103,7 +104,7 @@ SNES VC are strangely made so the ROM is altered and cannot be extracted without
  
 - It is useful to know that DMG is Original Gameboy and CGB is Gameboy Color.
 
-**NES**
+### NES
 
 1. Open the folder called 《rom》.
 
@@ -119,7 +120,7 @@ SNES VC are strangely made so the ROM is altered and cannot be extracted without
 
 4. Launch this script 
 
-**GameGear**
+### GameGear
 
 1. Open the folder called 《system》.
 
@@ -137,7 +138,7 @@ SNES VC are strangely made so the ROM is altered and cannot be extracted without
 
 ![](https://i.imgur.com/n1jI4sD.png?1)
 
-### Section II.I: Extracting a GBA VC title 
+## Section II.I: Extracting a GBA VC title 
 
 1. Navigate to the folder named 《exefs》 and press A.
 
