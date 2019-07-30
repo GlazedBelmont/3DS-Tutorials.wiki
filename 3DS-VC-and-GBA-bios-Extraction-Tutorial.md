@@ -10,16 +10,16 @@ Note that the same rules apply on digital games and physical games:
 
 _For more info, please visit https://3ds.eiphax.tech/piracy.html._
 
-**If you wanted to dump a GBA bios, click [here](https://github.com/GlaZedBelmont/3DS-Tutorials/wiki/3DS-VC-and-GBA-bios-Extraction-Tutorial#section-iii-dumping-a-gba-bios)**
+**If you wanted to dump a GBA bios, click [here](https://github.com/GlaZedBelmont/3DS-Tutorials/wiki/Dumping-a-GBA-bios-from-a-3DS-Virtual-Console.)**
 
-**Note that this is for 3DS-only**
+**Note that this is for 3DS only**
 
 This tutorial is valid for: 
 - Gameboy,
 - Gameboy Color,
 - NES,
 - Gameboy Advance,
-- GameGear
+- GameGear,
 
 NES VC uses the TNES header which makes them not playable if dumped and trying to fix the header is quite a pain. Luckily, we have a GodMode9 script thanks to [Validusername16](https://github.com/Validusername16) that fix the header for you.
 
@@ -184,17 +184,6 @@ SNES VC are strangely made so the ROM is altered and cannot be extracted without
 
 ![](https://i.imgur.com/OVJcbfG.png?1)
 
-### Section III: Dumping a GBA bios
-
-**Nintendo has included GBA bios in many VC titles, you can use this bios with gbarunner2 or an emulator to recreate that nostalgic boot screen.**
-
-1. In the 《romfs》 folder, if there is a file called 《agb.bin》, guess what, that's your GBA bios.
-
-![](https://i.imgur.com/zRvVML9.png?1)
-
-2. Press A on 《copy to gm9/out》 and you now have a legally obtained GBA bios.
-
-![](https://i.imgur.com/ZEJhWgg.png?1)
 
 ***
 
