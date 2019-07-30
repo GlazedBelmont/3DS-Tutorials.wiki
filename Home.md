@@ -4,4 +4,4 @@ If you wanted to dump roms from your Virtual console titles, click [here](https:
 
 If you wanted to AP patch your games, click [here](https://github.com/GlaZedBelmont/3DS-Tutorials/wiki/AP-Patching)
 
-There's also the French version of that guide here](https://github.com/GlaZedBelmont/3DS-Tutorials/wiki/AP-Patching-[French])
+There's also the French version of that guide [here](https://github.com/GlaZedBelmont/3DS-Tutorials/wiki/AP-Patching-[French])
