@@ -3,7 +3,7 @@
  
 In this guide, I will show you how to dump a GBA bios from one of your installed Virtual Console titles.
 
-**Note that not all VCs come with GBA bios, the GBA and GameGear dont seem to come with one**
+**Note that not all VCs come with GBA bios, the GBA and GameGear don't seem to come with one**
 
 ***
 
