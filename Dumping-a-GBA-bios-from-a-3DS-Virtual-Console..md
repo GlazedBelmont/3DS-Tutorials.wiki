@@ -1,5 +1,17 @@
 # GBA Bios dumping guide
 > by: Glazed_Belmont
+
+
+
+
+# Reminder
+
+**EVERYTHING HAS BEEN MOVED TO MY GITHUB.IO
+https://glazedbelmont.github.io**
+
+
+***
+
  
 In this guide, I will show you how to dump a GBA bios from one of your installed Virtual Console titles.
 
